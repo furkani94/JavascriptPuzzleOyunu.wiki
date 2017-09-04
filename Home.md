@@ -1,1 +1,2 @@
-Welcome to the JavascriptPuzzleOyunu wiki!
+
+<img src="https://i.imgur.com/kx8nrco.gif" />
