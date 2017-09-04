@@ -1,2 +1,2 @@
 
-<img src="https://i.imgur.com/kx8nrco.gif" />
+<img src="https://i.imgur.com/jUPxcdL.gif" />
